@@ -1,12 +1,15 @@
 package com.product.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.couchbase.core.mapping.Document;
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.validation.constraints.NotBlank;
+import javax.validation.constraints.Size;
 
-@Document
+@Entity
 public class Product {
 	@Id
 	String productId;
+	
 	String productName;
 	String productPrice;
 	String productDesc;

@@ -27,6 +27,7 @@ public class ProductServiceImpl implements ProductService {
 			products.add(product1);
 			products.add(product2);
 			products.add(product3);
+			createProducts(products);
 		}
 		return products;
 	}

@@ -1,11 +1,3 @@
-spring:
-  couchbase:
-    connection-string: "127.0.0.1"
-    user-name: "Administrator"
-    password: "Couchbase"
-    bucket-name: "product"
-spring.datasource.url: jdbc:h2:file:./camunda-h2-database
-
 multipart:
   enabled: true
   #location: roy-upload-tmp
