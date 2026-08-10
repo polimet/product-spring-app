@@ -1,17 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2022-07-28T19:22:27 IST" name="Default suite" finished-at="2022-07-28T19:22:29 IST" duration-ms="2312">
+  <suite started-at="2026-08-10T15:01:54 IST" name="ProductApiSuite" finished-at="2026-08-10T15:01:57 IST" duration-ms="2192">
     <groups>
     </groups>
-    <test started-at="2022-07-28T19:22:27 IST" name="Default test" finished-at="2022-07-28T19:22:29 IST" duration-ms="2312">
+    <test started-at="2026-08-10T15:01:54 IST" name="ProductApiTests" finished-at="2026-08-10T15:01:57 IST" duration-ms="2192">
+      <class name="Tests.TC04_editProduct">
+        <test-method signature="editProduct()[pri:0, instance:Tests.TC04_editProduct@31f9b85e]" started-at="2026-08-10T15:01:56 IST" name="editProduct" finished-at="2026-08-10T15:01:56 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editProduct -->
+      </class> <!-- Tests.TC04_editProduct -->
+      <class name="Tests.TC03_deleteProduct">
+        <test-method signature="deleteProduct()[pri:0, instance:Tests.TC03_deleteProduct@424e1977]" started-at="2026-08-10T15:01:56 IST" name="deleteProduct" finished-at="2026-08-10T15:01:57 IST" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+      </class> <!-- Tests.TC03_deleteProduct -->
+      <class name="Tests.TC01_GETProducts">
+        <test-method signature="getProductlist()[pri:0, instance:Tests.TC01_GETProducts@757277dc]" started-at="2026-08-10T15:01:54 IST" name="getProductlist" finished-at="2026-08-10T15:01:56 IST" duration-ms="1461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductlist -->
+      </class> <!-- Tests.TC01_GETProducts -->
       <class name="Tests.TC02_POST_request">
-        <test-method signature="createProductlist()[pri:0, instance:Tests.TC02_POST_request@17497425]" started-at="2022-07-28T19:22:27 IST" name="createProductlist" finished-at="2022-07-28T19:22:29 IST" duration-ms="2239" status="PASS">
+        <test-method signature="createProductlist()[pri:0, instance:Tests.TC02_POST_request@762ef0ea]" started-at="2026-08-10T15:01:56 IST" name="createProductlist" finished-at="2026-08-10T15:01:56 IST" duration-ms="454" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createProductlist -->
       </class> <!-- Tests.TC02_POST_request -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- ProductApiTests -->
+  </suite> <!-- ProductApiSuite -->
 </testng-results>

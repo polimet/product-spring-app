@@ -12,6 +12,8 @@ import io.restassured.http.Method;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 
+import static org.testng.Assert.assertEquals;
+
 public class TC03_deleteProduct {
 	
 	@Test
@@ -42,7 +44,14 @@ public class TC03_deleteProduct {
 		System.out.println("status code:" +statusCode);
 		String successCode= response.jsonPath().get("statusMessage");
 		System.out.println("response is:" +successCode);
-		
+
+		assertEquals(statusCode, 200);
+		assertEquals(successCode, "Successfully Deleted");
+
+		// Verify the delete actually landed in the database
+		Response getResponse = RestAssured.given().request(Method.GET, "/getlist");
+		Object deletedProduct = getResponse.jsonPath().get("find { it.productId == '5' }");
+		assertEquals(deletedProduct, null);
 
 }
 	

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ProductApiSuite">
+  <test name="ProductApiTests">
+    <classes>
+      <class name="Tests.TC01_GETProducts"/>
+      <class name="Tests.TC02_POST_request"/>
+      <class name="Tests.TC04_editProduct"/>
+      <class name="Tests.TC03_deleteProduct"/>
+    </classes>
+  </test>
+</suite>
