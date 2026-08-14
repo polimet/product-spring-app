@@ -51,7 +51,9 @@ public class ProductController {
 	@GetMapping("/getlist")
 	public List<Product> getlist() {
 		log.info("Get list called");
-		System.out.println("i am in get list API")
+		System.out.println("i am in get list API-1")
+		System.out.println("i am in get list API-2")
+		System.out.println("i am in get list API-3")
 		return productService.getProductList();
 	}
 
