@@ -51,6 +51,7 @@ public class ProductController {
 	@GetMapping("/getlist")
 	public List<Product> getlist() {
 		log.info("Get list called");
+		System.out.println("i am in get list API")
 		return productService.getProductList();
 	}
 
@@ -67,8 +68,7 @@ public class ProductController {
 			emailDetails.setMsgBody("A new product - " + productRequest.get(0).getProductName() + " has been created.");
 			Smsrequest sms = new Smsrequest("+917000571622", "Hello, A new Product has been created");
 			try{
-				emailNotificationClient.sendMail(emailDetails);
-				log.info("email sent");
+				emailNotificationClient.sendMail(emailDetails);log.info("email sent");
 				emailNotificationClient.sendMessage(sms);
 				log.info("message sent");
 			} catch (Exception e) {
