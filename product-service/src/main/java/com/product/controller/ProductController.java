@@ -78,6 +78,7 @@ public class ProductController {
 		} else {
 			map.put("response", "Products not created");
 		}
+		System.out.println("I am in createProduct ");
 		return map;
 	}
 	
